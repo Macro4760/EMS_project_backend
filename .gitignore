@@ -34,4 +34,33 @@ out/
 /.nb-gradle/
 
 ### VS Code ###
-.vscode/
+.vscode/*
+
+# 추가 추천 항목
+## Spring Boot / Gradle / Maven 공통
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+## Logs
+*.log
+logs/
+
+## Local configuration (절대 공유하면 안 됨)
+application-local.yml
+application-local.properties
+application-dev.yml
+application-dev.properties
+!/src/main/resources/application.yml
+!/src/main/resources/application-prod.yml
+
+## OS specific
+.DS_Store
+Thumbs.db
+
+## Temporary files
+*.tmp
+*.bak
+*.swp
+*~.nib
